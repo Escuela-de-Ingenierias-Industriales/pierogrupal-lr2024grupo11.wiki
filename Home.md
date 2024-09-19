@@ -44,3 +44,5 @@ Tornillos y tuercas m3
 ## Estudio de la programación IDE del Arduino Mega (interrupciones. lectura de encoders).
 
 ## Estudio del Arduino Mega 2560 para su programación con Simulink: librería y entorno específico.
+
+![image](https://github.com/user-attachments/assets/efa7178d-775b-49ed-8215-c5b274f6c67b)
