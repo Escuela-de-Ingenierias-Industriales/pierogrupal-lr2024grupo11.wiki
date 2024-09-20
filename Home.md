@@ -36,7 +36,8 @@ Tornillos y tuercas m3
 
 
 
-![image](https://github.com/user-attachments/assets/cb957712-d21e-4614-84b6-4af089638a67)
+![image](https://github.com/user-attachments/assets/c6fa7bf4-5492-4288-ab51-eb8989ec3ac7)
+
 
 
 
