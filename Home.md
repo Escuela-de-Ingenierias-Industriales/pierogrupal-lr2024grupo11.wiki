@@ -48,3 +48,6 @@ Tornillos y tuercas m3
 ## Estudio del Arduino Mega 2560 para su programación con Simulink: librería y entorno específico.
 
 ![image](https://github.com/user-attachments/assets/efa7178d-775b-49ed-8215-c5b274f6c67b)
+
+![image](https://github.com/user-attachments/assets/f6078ba4-2b57-40c3-a971-8964648098a8)
+
