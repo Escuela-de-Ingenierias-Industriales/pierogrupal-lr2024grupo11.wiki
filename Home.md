@@ -35,8 +35,8 @@ Tornillos y tuercas m3
 ### CABLEADO
 
 
+![image](https://github.com/user-attachments/assets/223e6119-58d5-4ad3-a908-af9b57069ebb)
 
-![image](https://github.com/user-attachments/assets/c6fa7bf4-5492-4288-ab51-eb8989ec3ac7)
 
 
 
